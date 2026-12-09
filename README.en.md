@@ -2,6 +2,7 @@
   <img src="https://gitee.com/aiexporter/paster/raw/master/image/logo.png" alt="Paster Logo" width="128" height="128"/>
   <h1>Paster - Clipboard Manager</h1>
   <p><strong>Lightweight · Efficient · Privacy-First · Completely Free</strong></p>
+  <p>Everything you copy stays within reach — clipboard history, screenshot annotation, offline OCR & translation, sticky notes and a utility toolbox in one app.</p>
   <p>
     <a href="#-features">Features</a> ·
     <a href="#-download--install">Download</a> ·
@@ -10,14 +11,15 @@
     <a href="#-privacy">Privacy</a>
   </p>
   <p>
-    <img src="https://img.shields.io/badge/Platform-Windows-blue?style=flat-square"/>
-    <img src="https://img.shields.io/badge/Version-1.4.0-green?style=flat-square"/>
-    <img src="https://img.shields.io/badge/License-GPLv3-orange?style=flat-square"/>
+    <img src="https://img.shields.io/badge/Platform-Windows_·_Linux-blue?style=flat-square"/>
+    <img src="https://img.shields.io/badge/Version-2.0.0-green?style=flat-square"/>
+    <img src="https://img.shields.io/badge/Price-Free-success?style=flat-square"/>
+    <img src="https://img.shields.io/badge/Data-Local-informational?style=flat-square"/>
   </p>
 </div>
 
 <div align="center" style="background-color:#fff3cd;border:1px solid #ffc107;border-radius:6px;padding:10px 16px;margin:12px 0;">
-  <strong>🚀 v1.4.0 Released: Customizable toolbar (drag-and-drop ordering / show-hide / separators), configurable tray left-click action, Select All (Ctrl+A) in Card Mode, revamped Sponsor/Feedback/About pages!</strong>
+  <strong>🚀 After a six-month break, Paster is back with v2.0.0: a fully redesigned Settings Center and Card Mode, unified window styling across the app, and a smoother update download experience — plus hide-tray-icon, folder rename/delete, OCR idle exit and more.</strong>
 </div>
 
 <div align="center" style="background:#fffbe6;border:1px solid #ffe58f;border-radius:8px;padding:16px 20px;margin:16px 0;">
@@ -29,17 +31,45 @@
 
 ---
 
+## ✨ What's New in 2.0.0
+
+<img src="image/v2.0.0/banner-v2.png" width="100%" alt="Paster V2.0.0"/>
+
+**Redesigned Settings Center** — a left sidebar grouped into General / Capabilities / App, single-column cards, and all 11 settings pages reorganized. Title bars, buttons, toggles and tooltips now share one visual language in both light and dark themes.
+
+**Refreshed Card Mode** — a floating toolbar with grouped buttons and line icons; hovering a card reveals an action bar for copy, edit, favorite, pin and delete, so common actions no longer live behind a right-click menu.
+
+**Unified Window Styling** — dialogs, popups and tooltips across the app now match the new Settings Center. The dark theme uses a bright deep-blue background instead of pure black.
+
+**Smoother Updates** — the download dialog shows progress, speed and time remaining; failed downloads can be retried.
+
+**Quality of Life** — hide the tray icon completely, click the taskbar icon once to show the window and again to hide it, rename or delete folders, and let the OCR service exit when idle to free memory.
+
+Screenshots below cover the main windows and a few of the built-in tools.
+
+---
+
 ## 📸 Screenshots
 
 <div align="center">
 
-**Light Theme**
+**Card Mode (Light)**
 
-<img src="https://gitee.com/aiexporter/paster/raw/master/image/1%E6%B5%85%E8%89%B2%E4%B8%BB%E9%A2%98.png" width="80%" alt="Light Theme"/>
+<img src="image/v2.0.0/card-mode-light.png" width="90%" alt="Card Mode - Light"/>
 
-**Dark Theme**
+**Card Mode (Dark)**
 
-<img src="https://gitee.com/aiexporter/paster/raw/master/image/2%E6%B7%B1%E8%89%B2%E4%B8%BB%E9%A2%98.png" width="80%" alt="Dark Theme"/>
+<img src="image/v2.0.0/card-mode-dark.png" width="90%" alt="Card Mode - Dark"/>
+
+**Settings Center (Light / Dark)**
+
+| Light | Dark |
+|:---:|:---:|
+| <img src="image/v2.0.0/settings-light.png" width="100%" alt="Settings - Light"/> | <img src="image/v2.0.0/settings-dark.png" width="100%" alt="Settings - Dark"/> |
+
+**Quick Insert**
+
+<img src="image/v2.0.0/quick-insert.png" width="55%" alt="Quick Insert"/>
 
 **Search Highlighting**
 
@@ -159,12 +189,12 @@ Choose from: Copy to clipboard, Save to file, or Pin to desktop.
 Recognize text from screenshots or images. Supports Chinese and English.
 
 **Usage:**
-- **Prerequisite:** Ensure Tesseract OCR engine is available in Settings → OCR
+- **Prerequisite:** Install at least one OCR engine in Settings → OCR (Tesseract, or PaddleOCR V4 on Windows; one-click installation supported)
 - **How to use:**
   - Click 「OCR」 in the screenshot toolbar after capture
   - Click 「OCR」 in the image preview window
 
-Results appear in a popup — one-click copy. Multiple result windows can be open simultaneously, each draggable, resizable, and pinnable.
+Results appear in a popup — one-click copy. Multiple result windows can be open simultaneously, each draggable, resizable, and pinnable. In 2.0.0, the OCR service exits automatically after a period of inactivity to free memory and restarts on the next recognition.
 
 ### 🌐 Offline Translation
 Built-in Argos Translate offline translation engine supporting Chinese↔English bidirectional translation. Runs entirely locally with no internet required, ensuring privacy.
@@ -240,6 +270,11 @@ Customizable global shortcuts to show/hide the main window, launch screenshot, q
 
 **Usage:** Go to Settings → Hotkeys to customize. Supports Ctrl/Alt/Shift + any key. Conflict detection is automatic.
 
+### ⚙️ Settings Center
+The entire Settings Center was redesigned in 2.0.0: a left sidebar grouped into General / Capabilities / App, single-column cards on the right, and all 11 pages reorganized. Title bars, buttons, dropdowns, toggles and tooltips now share one visual language in both light and dark themes.
+
+**Usage:** Open Settings from the tray menu or the main window toolbar. Choose a group and page on the left, adjust options on the right; the footer keeps Reset Page / Reset All / Apply / Cancel / OK. Changes preview instantly and are written to config on OK.
+
 ### 🌓 Dark / Light Theme
 One-click toggle between light and dark themes.
 
@@ -247,7 +282,7 @@ One-click toggle between light and dark themes.
 - **Method 1:** Click the moon/sun icon in the toolbar
 - **Method 2:** Select theme in Settings → Appearance via radio buttons
 
-Changes take effect instantly across the entire app, including tray menu and screenshot tool.
+Changes take effect instantly. In 2.0.0, the Settings Center, Card Mode, dialogs and tooltips share one window style; the dark theme uses a bright deep-blue background instead of pure black, and covers the entire app.
 
 ### 🎨 Card Customization
 Adjust card size, opacity, and text alignment.
@@ -257,7 +292,7 @@ Adjust card size, opacity, and text alignment.
 - **Card opacity:** 0% ~ 100% (0 = fully transparent, 100 = fully opaque)
 - **Card alignment:** Left / Center / Center-Right / Center-Left / Center-Outward / Right
 
-All changes take effect in real-time.
+In 2.0.0, Card Mode uses a floating toolbar with grouped buttons and line icons; hovering a card reveals an action bar for copy, edit, favorite, pin and delete. All changes take effect in real-time.
 
 ### 📍 Window Positioning
 Multiple preset window positions to fit your workflow.
@@ -293,7 +328,7 @@ Code snippets are automatically detected and displayed with colorful syntax high
 ### 🗃️ Folder Management
 Organize clipboard history into custom folders for better categorization.
 
-**Usage:** Click 「+」 in the toolbar to create a folder. Right-click a card → 「Copy to Folder」 or 「Move to Folder」. Use the folder dropdown in the toolbar to filter: All / Uncategorized / Specific folder. Folders are persisted locally.
+**Usage:** Click 「+」 in the toolbar to create a folder. Right-click a card → 「Copy to Folder」 or 「Move to Folder」. Use the folder dropdown in the toolbar to filter: All / Uncategorized / Specific folder. Folders are persisted locally. In 2.0.0, folders can be renamed or deleted directly from the folder dropdown; deleting a folder keeps its items and moves them back to Uncategorized.
 
 ### 🖼️ Grid Overview
 Browse all clipboard items in a tiled grid layout for quick visual scanning.
@@ -336,7 +371,7 @@ Automatically checks for new versions to keep you up to date.
 - **Manual:** Right-click tray icon → 「Check for Updates」
 - **Settings:** Go to Settings → Update tab to view version info
 
-When a new version is found, one-click to open the download page.
+When a new version is found, you can read the release notes and download directly. The download dialog shows progress, speed and time remaining; failed downloads can be retried.
 
 ### 🌐 Language Switch
 Supports Chinese and English interfaces.
@@ -351,7 +386,7 @@ Temporarily pause clipboard monitoring to protect sensitive content.
 ### 🖥️ System Tray
 Paster lives in the system tray — runs quietly in the background, one click away when needed.
 
-**Usage:** The tray icon appears on launch. Right-click menu includes: Show/Hide, Quick Insert, Screenshot, Pause Monitoring, Toggle Theme, Clear History, Export/Import Backup, Settings, Check Updates, Help, Quit. Left-click/double-click toggles the main window. Close minimizes to tray by default (configurable in Settings).
+**Usage:** The tray icon appears on launch. Right-click menu includes: Show/Hide, Quick Insert, Screenshot, Pause Monitoring, Toggle Theme, Clear History, Export/Import Backup, Settings, Check Updates, Help, Quit. Left-click/double-click toggles the main window. In 2.0.0, clicking the taskbar icon shows the window once and hides it on the next click; you can also hide the tray icon entirely in Settings → General, keeping only hotkeys and the taskbar entry. Close minimizes to tray by default (configurable in Settings).
 
 ---
 
@@ -361,14 +396,14 @@ Download the latest release for your platform from [**Releases**](https://gitee.
 
 | Platform | Package | Notes |
 |----------|---------|-------|
-| **Windows** | `Paser-Setup.exe` | Extract and run, no installation required |
-| **Linux** | `Paster-x86_64.AppImage` | Set executable permission and run (see guide below) |
-| **macOS** | `Paster.dmg` | Drag to Applications folder (see guide below) |
+| **Windows** | `PasterInstallerV2.0.0.exe` | Primary platform. Run the installer after download |
+| **Linux** | Contact the author | Ubuntu 24.04+ x86_64; built on request |
+| **macOS** | Contact the author | Built on request; not part of the regular release |
 
 **System Requirements:**
 - **Windows:** Windows 10 / Windows 11
 - **Linux:** Ubuntu 24.04+ x86_64 only. ARM architecture is not currently supported — contact the author if you need an ARM build. Due to limited resources, Windows version is the primary focus
-- **macOS:** Apple Silicon (M-series) only. Intel Macs are not currently supported. Due to limited resources, please contact the author if you encounter any bugs
+- **macOS:** Not part of the regular release. Due to limited resources, contact the author if you need a macOS build
 
 ---
 
@@ -415,8 +450,10 @@ You can also double-click the file and select "Execute".
 
 ### macOS
 
+> macOS builds are provided on request only and are not part of the regular release.
+
 **Installation steps:**
-1. Download `Paster.dmg`
+1. Obtain the macOS build from the author
 2. Double-click to mount, drag `Paster.app` into the **Applications** folder
 3. First launch: Right-click `Paster.app` → select "Open" (bypass unsigned app warning)
 4. Click "Open" on the security prompt
@@ -425,7 +462,6 @@ You can also double-click the file and select "Execute".
 **Important Notes:**
 - First launch will request **Accessibility** and **Input Monitoring** permissions (for global hotkeys and auto-paste) — grant these in System Settings when prompted
 - macOS uses the native Vision framework for OCR (no additional installation required)
-- Supports both Intel and Apple Silicon (universal binary)
 - Data storage location: `~/Library/Application Support/Paster/`
 
 ---
@@ -448,7 +484,43 @@ You can also double-click the file and select "Execute".
 
 ## 📜 Changelog
 
-### v1.4.0 (Latest Release)
+### v2.0.0 (Latest Release)
+
+> 2026-12-09 · After a six-month break, Paster restarts with 2.0.0 — a new starting point for the next stage.
+
+**⚙️ Settings Center Rebuilt:**
+- Left sidebar grouped into General / Capabilities / App; single-column cards on the right; all 11 settings pages reorganized.
+- Unified title bars, buttons, dropdowns, toggles and tooltips, fully adapted to light and dark themes.
+- Appearance page reflowed: theme, desktop floating component, 12 window styles and their options now work together on one screen.
+- Update and About pages redesigned for clearer version info and update entry points.
+
+**🃏 Card Mode Refresh:**
+- Floating toolbar with grouped buttons and a unified line-icon set.
+- Hovering a card reveals an action bar: copy, edit, favorite, pin, delete, open file location.
+- Fixed wheel scrolling when blank space exists between cards.
+
+**🪟 Unified Window Styling:**
+- Settings Center, Card Mode, dialogs and tooltips now share one window style.
+- Dark theme switched to a bright deep-blue background instead of pure black; light-theme controls and tooltips have clearer contrast.
+- Tooltips and context menus unified across the app to remove inconsistent light/dark surfaces.
+
+**⬇️ Update Download Experience:**
+- Download dialog shows progress, speed and time remaining; failed downloads can be retried.
+- The installer starts directly after download.
+
+**🧩 Quality of Life:**
+- New "Hide tray icon" option: Paster can run completely invisible, leaving only hotkeys and the taskbar entry.
+- Clicking the taskbar icon shows the main window once and hides it on the next click.
+- Folders can be renamed or deleted; deleting a folder moves its items back to Uncategorized.
+- OCR service exits automatically when idle to free memory and restarts on the next recognition.
+- General window and control polish, with several display and interaction fixes.
+
+**🙏 Thanks:**
+- Thanks to everyone who reported issues and shared feedback.
+
+---
+
+### v1.4.0
 
 **🧰 Customizable Toolbar (Settings -> General):**
 - The top toolbar shared by all 12 appearances is now fully customizable: choose which buttons to show and in what order; changes sync to every appearance window in real time.

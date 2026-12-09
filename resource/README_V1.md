@@ -1,3 +1,4 @@
+> ⚠️ 本文档为 Paster 1.x 的历史版本说明，仅作归档保留；最新版本请阅读 [README.md](../README.md)。
 <div align="center">
   <img src="https://gitee.com/aiexporter/paster/raw/master/image/logo.png" alt="Paster Logo" width="128" height="128"/>
   <h1>Paster - 剪贴板增强工具</h1>
