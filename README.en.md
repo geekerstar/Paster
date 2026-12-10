@@ -12,14 +12,14 @@
   </p>
   <p>
     <img src="https://img.shields.io/badge/Platform-Windows_·_Linux-blue?style=flat-square"/>
-    <img src="https://img.shields.io/badge/Version-2.0.0-green?style=flat-square"/>
+    <img src="https://img.shields.io/badge/Version-2.0.1-green?style=flat-square"/>
     <img src="https://img.shields.io/badge/Price-Free-success?style=flat-square"/>
     <img src="https://img.shields.io/badge/Data-Local-informational?style=flat-square"/>
   </p>
 </div>
 
 <div align="center" style="background-color:#fff3cd;border:1px solid #ffc107;border-radius:6px;padding:10px 16px;margin:12px 0;">
-  <strong>🚀 After a six-month break, Paster is back with v2.0.0: a fully redesigned Settings Center and Card Mode, unified window styling across the app, and a smoother update download experience — plus hide-tray-icon, folder rename/delete, OCR idle exit and more.</strong>
+  <strong>🚀 Paster v2.0.1: send images between phone and PC, a cleaner sharing window, and shorter waits for large images.</strong>
 </div>
 
 <div align="center" style="background:#fffbe6;border:1px solid #ffe58f;border-radius:8px;padding:16px 20px;margin:16px 0;">
@@ -396,7 +396,7 @@ Download the latest release for your platform from [**Releases**](https://gitee.
 
 | Platform | Package | Notes |
 |----------|---------|-------|
-| **Windows** | `PasterInstallerV2.0.0.exe` | Primary platform. Run the installer after download |
+| **Windows** | `PasterInstallerV2.0.1.exe` | Primary platform. Run the installer after download |
 | **Linux** | Contact the author | Ubuntu 24.04+ x86_64; built on request |
 | **macOS** | Contact the author | Built on request; not part of the regular release |
 
@@ -484,7 +484,31 @@ You can also double-click the file and select "Execute".
 
 ## 📜 Changelog
 
-### v2.0.0 (Latest Release)
+### v2.0.1 (Latest Release)
+
+> 2026-12-10 · A LAN sharing update with image transfer between phone and PC.
+
+**📱 LAN Sharing:**
+- The sharing window now puts the phone QR code and the PC passcode side by side; the QR code, online devices, send area and transfer log are easier to find.
+- Nearby devices now show as cards when connecting; the manual address box sits in an expandable section, so finding a device is more direct.
+
+**🖼️ Images Between Phone and PC:**
+- On the PC, drag an image into the sharing window, pick a file, or press Ctrl+V to send it.
+- The phone web page now has camera and file pickers at the bottom; sent images appear in the PC clipboard history.
+- The transfer record shows whether an image came from the phone or was sent to it, and whether it arrived; received images can be saved or found in their folder.
+
+**🛠️ More Stable:**
+- Long LAN sharing sessions are less likely to slow the PC down.
+- Large images from the phone finish sending sooner.
+- Fixed duplicate copies of images sent from the phone.
+- Paging, image previews and image saving on the phone web page are smoother.
+
+**🙏 Thanks:**
+- Thanks to everyone who reported issues with LAN sharing, the phone page and image transfer.
+
+---
+
+### v2.0.0
 
 > 2026-12-09 · After a six-month break, Paster restarts with 2.0.0 — a new starting point for the next stage.
 

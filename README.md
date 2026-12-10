@@ -4,7 +4,7 @@
   <p><strong>轻量 · 高效 · 隐私安全 · 完全免费</strong></p>
   <p>复制过的内容永不丢失 — 剪贴板历史、截图标注、离线 OCR/翻译、桌面便签、实用工具箱，一个工具全搞定</p>
   <p>
-    <a href="https://gitee.com/aiexporter/paster/releases"><img src="https://img.shields.io/badge/立即下载-v2.0.0-brightgreen?style=for-the-badge" alt="立即下载"/></a>
+    <a href="https://gitee.com/aiexporter/paster/releases"><img src="https://img.shields.io/badge/立即下载-v2.0.1-brightgreen?style=for-the-badge" alt="立即下载"/></a>
     &nbsp;
     <a href="#-效果预览"><img src="https://img.shields.io/badge/查看预览-截图-blue?style=for-the-badge" alt="效果预览"/></a>
     &nbsp;
@@ -23,14 +23,14 @@
   </p>
   <p>
     <img src="https://img.shields.io/badge/平台-Windows_·_Linux-blue?style=flat-square"/>
-    <img src="https://img.shields.io/badge/版本-2.0.0-green?style=flat-square"/>
+    <img src="https://img.shields.io/badge/版本-2.0.1-green?style=flat-square"/>
     <img src="https://img.shields.io/badge/价格-永久免费-success?style=flat-square"/>
     <img src="https://img.shields.io/badge/数据-本地存储-informational?style=flat-square"/>
     <img src="https://gitee.com/aiexporter/paster/badge/star.svg?theme=dark" alt="Gitee Stars"/>
   </p>
 </div>
 <div align="center" style="background-color:#fff3cd;border:1px solid #ffc107;border-radius:6px;padding:10px 16px;margin:12px 0;">
-  <strong>🚀 时隔半年，重启更新：Paster v2.0.0 正式发布！全新的设置中心与卡片模式，统一的全软件窗口样式，更新下载体验升级；新增隐藏托盘图标、文件夹重命名 / 删除、OCR 闲置自动退出等实用改进。</strong>
+  <strong>🚀 v2.0.1 已发布：手机和电脑可以互传图片，共享窗口重新整理，发送大图等待更短。</strong>
 </div>
 
 
@@ -529,7 +529,7 @@ V2.0.0 重新设计了整套设置界面：左侧按「常用 / 能力 / 应用�
 
 | 平台 | 获取方式 | 说明 |
 |------|----------|------|
-| **Windows** ⭐ | `PasterInstallerV2.0.0.exe` | 主力维护平台，下载安装包后运行即可 |
+| **Windows** ⭐ | `PasterInstallerV2.0.1.exe` | 主力维护平台，下载安装包后运行即可 |
 | **Linux** | 联系作者获取 | 支持 Ubuntu 24.04+ x86_64，需联系作者按需编译分发 |
 
 **系统要求：**
@@ -672,7 +672,35 @@ chmod +x Paster-x86_64.AppImage
 
 ## 📜 更新日志
 
-### v2.0.0（最新版本）
+### v2.0.1（最新版本）
+
+> 2026-12-10 · 局域网共享窗口重新整理，手机和电脑可以互传图片。
+
+**📱 局域网共享：**
+
+- 共享窗口重新整理，手机扫码和电脑口令分成两栏；二维码、在线设备、发送内容和传输记录更清楚
+- 连接附近设备时改成设备卡片，手动输入地址收进可展开区域，找设备更直观
+
+**🖼️ 手机和电脑互传图片：**
+
+- 电脑端可以直接把图片拖进共享窗口，也可以选图片或按 Ctrl+V 粘贴发送
+- 手机网页底部新增拍照和选图入口，发送后电脑的剪贴板历史里就能看到
+- 电脑端会显示图片是手机发来的还是发到手机的，以及有没有收到；收到的图片可以直接另存，或打开原图所在文件夹
+
+**🛠️ 用起来更稳：**
+
+- 长时间开着局域网共享，电脑也不容易变慢
+- 手机发送大图后，等待时间更短
+- 修复手机传来的图片在电脑上重复出现的问题
+- 手机网页翻页、图片预览和保存图片更顺畅
+
+**🙏 感谢反馈：**
+
+- 感谢反馈局域网共享、手机网页和图片传输问题的用户。
+
+---
+
+### v2.0.0
 
 > 时隔半年，重启更新。版本号从 1.x 跨到 2.0.0，作为下一阶段的起点。
 
