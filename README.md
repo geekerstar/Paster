@@ -4,7 +4,7 @@
   <p><strong>轻量 · 高效 · 隐私安全 · 完全免费</strong></p>
   <p>复制过的内容永不丢失 — 剪贴板历史、截图标注、离线 OCR/翻译、桌面便签、实用工具箱，一个工具全搞定</p>
   <p>
-    <a href="https://gitee.com/aiexporter/paster/releases"><img src="https://img.shields.io/badge/立即下载-v2.0.1-brightgreen?style=for-the-badge" alt="立即下载"/></a>
+    <a href="https://gitee.com/aiexporter/paster/releases"><img src="https://img.shields.io/badge/立即下载-v2.0.2-brightgreen?style=for-the-badge" alt="立即下载"/></a>
     &nbsp;
     <a href="#-效果预览"><img src="https://img.shields.io/badge/查看预览-截图-blue?style=for-the-badge" alt="效果预览"/></a>
     &nbsp;
@@ -23,14 +23,14 @@
   </p>
   <p>
     <img src="https://img.shields.io/badge/平台-Windows_·_Linux-blue?style=flat-square"/>
-    <img src="https://img.shields.io/badge/版本-2.0.1-green?style=flat-square"/>
+    <img src="https://img.shields.io/badge/版本-2.0.2-green?style=flat-square"/>
     <img src="https://img.shields.io/badge/价格-永久免费-success?style=flat-square"/>
     <img src="https://img.shields.io/badge/数据-本地存储-informational?style=flat-square"/>
     <img src="https://gitee.com/aiexporter/paster/badge/star.svg?theme=dark" alt="Gitee Stars"/>
   </p>
 </div>
 <div align="center" style="background-color:#fff3cd;border:1px solid #ffc107;border-radius:6px;padding:10px 16px;margin:12px 0;">
-  <strong>🚀 v2.0.1 已发布：手机和电脑可以互传图片，共享窗口重新整理，发送大图等待更短。</strong>
+  <strong>🚀 v2.0.2 已发布：截图工具栏换新，扩展工具与贴图菜单更好用。</strong>
 </div>
 
 
@@ -529,7 +529,7 @@ V2.0.0 重新设计了整套设置界面：左侧按「常用 / 能力 / 应用�
 
 | 平台 | 获取方式 | 说明 |
 |------|----------|------|
-| **Windows** ⭐ | `PasterInstallerV2.0.1.exe` | 主力维护平台，下载安装包后运行即可 |
+| **Windows** ⭐ | `PasterInstallerV2.0.2.exe` | 主力维护平台，下载安装包后运行即可 |
 | **Linux** | 联系作者获取 | 支持 Ubuntu 24.04+ x86_64，需联系作者按需编译分发 |
 
 **系统要求：**
@@ -672,7 +672,30 @@ chmod +x Paster-x86_64.AppImage
 
 ## 📜 更新日志
 
-### v2.0.1（最新版本）
+### v2.0.2（最新版本）
+
+> 2026-12-11 · 截图工具栏换新，扩展工具与贴图菜单更好用。
+
+**📷 截图与标注：**
+
+- 截图工具栏改为更紧凑的胶囊造型，浅色纯白、深色深蓝，两端更圆润
+- 截图和录屏分成两个模式按钮，选中的工具图标变白，当前状态更清楚
+- 扩展工具重新分组，二级配置弹窗会避开工具条，输入文字正常
+- 再次点击当前工具可取消选中；同一位置优先开始新绘制，不再误选旧图元
+- 聚光工具新增矩形、圆角矩形和菱形，水印文字可以正常显示
+
+**🪟 贴图窗口：**
+
+- 贴图右键菜单重新整理并收窄，复制、另存、OCR、旋转翻转和缩放更好找
+
+**🛠️ 用起来更稳：**
+
+- 修复设置页部分开关点击无反应、修改无法保存的问题
+- 修复桌面悬浮球图标位置偏移的问题
+
+---
+
+### v2.0.1
 
 > 2026-12-10 · 局域网共享窗口重新整理，手机和电脑可以互传图片。
 

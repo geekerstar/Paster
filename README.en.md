@@ -12,14 +12,14 @@
   </p>
   <p>
     <img src="https://img.shields.io/badge/Platform-Windows_·_Linux-blue?style=flat-square"/>
-    <img src="https://img.shields.io/badge/Version-2.0.1-green?style=flat-square"/>
+    <img src="https://img.shields.io/badge/Version-2.0.2-green?style=flat-square"/>
     <img src="https://img.shields.io/badge/Price-Free-success?style=flat-square"/>
     <img src="https://img.shields.io/badge/Data-Local-informational?style=flat-square"/>
   </p>
 </div>
 
 <div align="center" style="background-color:#fff3cd;border:1px solid #ffc107;border-radius:6px;padding:10px 16px;margin:12px 0;">
-  <strong>🚀 Paster v2.0.1: send images between phone and PC, a cleaner sharing window, and shorter waits for large images.</strong>
+  <strong>🚀 Paster v2.0.2: a fresh screenshot toolbar, easier extended tools, and a cleaner pin menu.</strong>
 </div>
 
 <div align="center" style="background:#fffbe6;border:1px solid #ffe58f;border-radius:8px;padding:16px 20px;margin:16px 0;">
@@ -396,7 +396,7 @@ Download the latest release for your platform from [**Releases**](https://gitee.
 
 | Platform | Package | Notes |
 |----------|---------|-------|
-| **Windows** | `PasterInstallerV2.0.1.exe` | Primary platform. Run the installer after download |
+| **Windows** | `PasterInstallerV2.0.2.exe` | Primary platform. Run the installer after download |
 | **Linux** | Contact the author | Ubuntu 24.04+ x86_64; built on request |
 | **macOS** | Contact the author | Built on request; not part of the regular release |
 
@@ -484,7 +484,27 @@ You can also double-click the file and select "Execute".
 
 ## 📜 Changelog
 
-### v2.0.1 (Latest Release)
+### v2.0.2 (Latest Release)
+
+> 2026-12-11 · A fresh screenshot toolbar, easier extended tools, and a cleaner pin menu.
+
+**📷 Screenshot & Annotation:**
+- The screenshot toolbar now has a compact capsule shape: pure white in light mode, deep blue in dark mode, with rounder ends.
+- Capture and recording are separate mode buttons; selected tools turn white for a clearer state.
+- Extended tools are regrouped; secondary option popups stay clear of the toolbar and accept text input.
+- Click the active tool again to deselect it; drawing at the same spot starts a new mark instead of selecting an old one.
+- Spotlight now supports rectangle, rounded rectangle and diamond shapes; watermark text now renders correctly.
+
+**🪟 Pin Window:**
+- The right-click menu is reorganized and narrower, grouping copy, save as, OCR, rotate/flip and zoom.
+
+**🛠️ More Stable:**
+- Fixed settings switches that did not respond or save changes.
+- Fixed the floating ball icon offset.
+
+---
+
+### v2.0.1
 
 > 2026-12-10 · A LAN sharing update with image transfer between phone and PC.
 
