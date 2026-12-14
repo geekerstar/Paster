@@ -542,7 +542,7 @@ V2.0.0 重新设计了整套设置界面：左侧按「常用 / 能力 / 应用�
 
 **升级说明：** 覆盖安装可保留历史数据。建议升级前通过托盘菜单「导出数据」备份 `.pasterbak` 文件。
 
-> **Linux 用户获取方式：** 请通过 Gitee [Issues](https://gitee.com/aiexporter/paster/issues) 留言，或关注公众号【边缘计算组态仿真软件】联系作者，说明系统版本与架构，作者将按需编译后提供安装包。
+> **Linux 用户获取方式：** 请通过 Gitee [Issues](https://gitee.com/aiexporter/paster/issues) 留言，或关注公众号【物联软件】联系作者，说明系统版本与架构，作者将按需编译后提供安装包。
 
 ---
 
@@ -620,7 +620,7 @@ Linux 版目前由作者按需编译分发，请通过 Gitee Issues 或公众号
 <details>
 <summary><strong>如何反馈 Bug 或提功能建议？</strong></summary>
 
-欢迎在 [Gitee Issues](https://gitee.com/aiexporter/paster/issues) 留言，或关注公众号【边缘计算组态仿真软件】私信反馈。
+欢迎在 [Gitee Issues](https://gitee.com/aiexporter/paster/issues) 留言，或关注公众号【物联软件】私信反馈。
 </details>
 
 ---
@@ -1008,7 +1008,7 @@ chmod +x Paster-x86_64.AppImage
 
 <div align="center">
   <img src="https://gitee.com/aiexporter/paster/raw/master/image/weixin.png" width="240" alt="微信公众号二维码"/>
-  <p><strong>扫码关注公众号【边缘计算组态仿真软件】</strong></p>
+  <p><strong>扫码关注公众号【物联软件】</strong></p>
   <p>获取最新版本通知、功能更新与开发动态 · Linux 版编译包也可通过此处联系</p>
 </div>
 

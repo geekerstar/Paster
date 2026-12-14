@@ -22,7 +22,7 @@
 <div align="center" style="background:#fffbe6;border:1px solid #ffe58f;border-radius:8px;padding:16px 20px;margin:16px 0;">
   <p><strong>🎉 本软件永久免费使用，纯为爱发电持续更新！🎉 </strong></p>
   <p><strong>觉得好用别忘了 ⭐ Star 支持一下！</strong></p>
-  <p><strong>欢迎大家关注公众号【边缘计算组态仿真软件】，第一时间获取最新版本更新、实用教程与更多桌面效率工具。</strong></p>
+  <p><strong>欢迎大家关注公众号【物联软件】，第一时间获取最新版本更新、实用教程与更多桌面效率工具。</strong></p>
   <p><strong>使用中遇到 Bug、功能建议都欢迎随时留言反馈，用心优化打磨更好用的剪贴板工具！</strong></p>
 </div>
 
@@ -1126,7 +1126,7 @@ chmod +x Paster-x86_64.AppImage
 
 <div align="center">
   <img src="https://gitee.com/aiexporter/paster/raw/master/image/weixin.png" width="240" alt="微信公众号二维码"/>
-  <p><strong>扫码关注公众号【边缘计算组态仿真软件】</strong></p>
+  <p><strong>扫码关注公众号【物联软件】</strong></p>
   <p>获取最新版本通知、功能更新与开发动态</p>
 </div>
 

@@ -51,4 +51,4 @@
 
 Paster 是一款 Windows 剪贴板增强工具：自动记录复制过的文字、图片、文件、链接与代码，并提供截图标注、图片识字、离线翻译、桌面便签、局域网共享与实用工具箱。所有数据只存在本地，不联网、不上传，永久免费。
 
-使用中遇到问题或有功能建议，欢迎在 [Issues](https://gitee.com/aiexporter/paster/issues) 留言。更多更新与教程，请关注公众号「边缘计算组态仿真软件」。
+使用中遇到问题或有功能建议，欢迎在 [Issues](https://gitee.com/aiexporter/paster/issues) 留言。更多更新与教程，请关注公众号「物联软件」。
