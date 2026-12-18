@@ -4,7 +4,7 @@
   <p><strong>轻量 · 高效 · 隐私安全 · 完全免费</strong></p>
   <p>复制过的内容永不丢失 — 剪贴板历史、截图标注、离线 OCR/翻译、桌面便签、实用工具箱，一个工具全搞定</p>
   <p>
-    <a href="https://gitee.com/aiexporter/paster/releases"><img src="https://img.shields.io/badge/立即下载-v2.0.2-brightgreen?style=for-the-badge" alt="立即下载"/></a>
+    <a href="https://gitee.com/aiexporter/paster/releases"><img src="https://img.shields.io/badge/立即下载-v2.0.3-brightgreen?style=for-the-badge" alt="立即下载"/></a>
     &nbsp;
     <a href="#-效果预览"><img src="https://img.shields.io/badge/查看预览-截图-blue?style=for-the-badge" alt="效果预览"/></a>
     &nbsp;
@@ -23,14 +23,14 @@
   </p>
   <p>
     <img src="https://img.shields.io/badge/平台-Windows_·_Linux-blue?style=flat-square"/>
-    <img src="https://img.shields.io/badge/版本-2.0.2-green?style=flat-square"/>
+    <img src="https://img.shields.io/badge/版本-2.0.3-green?style=flat-square"/>
     <img src="https://img.shields.io/badge/价格-永久免费-success?style=flat-square"/>
     <img src="https://img.shields.io/badge/数据-本地存储-informational?style=flat-square"/>
     <img src="https://gitee.com/aiexporter/paster/badge/star.svg?theme=dark" alt="Gitee Stars"/>
   </p>
 </div>
 <div align="center" style="background-color:#fff3cd;border:1px solid #ffc107;border-radius:6px;padding:10px 16px;margin:12px 0;">
-  <strong>🚀 v2.0.2 已发布：截图工具栏换新，扩展工具与贴图菜单更好用。</strong>
+  <strong>🚀 v2.0.3 已发布：历史记录支持最近使用优先，复制后自动收起主窗口。</strong>
 </div>
 
 
@@ -529,7 +529,7 @@ V2.0.0 重新设计了整套设置界面：左侧按「常用 / 能力 / 应用�
 
 | 平台 | 获取方式 | 说明 |
 |------|----------|------|
-| **Windows** ⭐ | `PasterInstallerV2.0.2.exe` | 主力维护平台，下载安装包后运行即可 |
+| **Windows** ⭐ | `PasterInstallerV2.0.3.exe` | 主力维护平台，下载安装包后运行即可 |
 | **Linux** | 联系作者获取 | 支持 Ubuntu 24.04+ x86_64，需联系作者按需编译分发 |
 
 **系统要求：**
@@ -672,7 +672,27 @@ chmod +x Paster-x86_64.AppImage
 
 ## 📜 更新日志
 
-### v2.0.2（最新版本）
+### v2.0.3（最新版本）
+
+> 2026-12-18 · 历史记录更好找，复制后自动收起窗口。
+
+**🧲 历史记录更好找：**
+
+- 新增「最近使用优先」排序，用过的记录会自动排到前面（默认关闭，可在设置里开启）
+- 新增「置顶记录始终在最前」和「使用后立即刷新列表」选项，可在「设置 → 通用 → 历史与存储」里调整
+
+**📋 复制更顺手：**
+
+- 点击卡片复制后，主窗口会自动收起，焦点回到原来的应用；固定主窗口时保持打开
+- 「设置 → 通用 → 主面板与通知」新增「复制后关闭主窗口」开关，可以随时关掉这个行为
+
+**🧰 截图工具栏：**
+
+- 调整截图工具栏的按钮大小和间距，点击更从容，不容易误触
+
+---
+
+### v2.0.2
 
 > 2026-12-11 · 截图工具栏换新，扩展工具与贴图菜单更好用。
 

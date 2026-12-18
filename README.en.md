@@ -12,14 +12,14 @@
   </p>
   <p>
     <img src="https://img.shields.io/badge/Platform-Windows_·_Linux-blue?style=flat-square"/>
-    <img src="https://img.shields.io/badge/Version-2.0.2-green?style=flat-square"/>
+    <img src="https://img.shields.io/badge/Version-2.0.3-green?style=flat-square"/>
     <img src="https://img.shields.io/badge/Price-Free-success?style=flat-square"/>
     <img src="https://img.shields.io/badge/Data-Local-informational?style=flat-square"/>
   </p>
 </div>
 
 <div align="center" style="background-color:#fff3cd;border:1px solid #ffc107;border-radius:6px;padding:10px 16px;margin:12px 0;">
-  <strong>🚀 Paster v2.0.2: a fresh screenshot toolbar, easier extended tools, and a cleaner pin menu.</strong>
+  <strong>🚀 Paster v2.0.3: recently used items can stay on top, and the main window closes after copying.</strong>
 </div>
 
 <div align="center" style="background:#fffbe6;border:1px solid #ffe58f;border-radius:8px;padding:16px 20px;margin:16px 0;">
@@ -396,7 +396,7 @@ Download the latest release for your platform from [**Releases**](https://gitee.
 
 | Platform | Package | Notes |
 |----------|---------|-------|
-| **Windows** | `PasterInstallerV2.0.2.exe` | Primary platform. Run the installer after download |
+| **Windows** | `PasterInstallerV2.0.3.exe` | Primary platform. Run the installer after download |
 | **Linux** | Contact the author | Ubuntu 24.04+ x86_64; built on request |
 | **macOS** | Contact the author | Built on request; not part of the regular release |
 
@@ -484,7 +484,24 @@ You can also double-click the file and select "Execute".
 
 ## 📜 Changelog
 
-### v2.0.2 (Latest Release)
+### v2.0.3 (Latest Release)
+
+> 2026-12-18 · Easier history sorting and the main window closes after copying.
+
+**🧲 Easier History:**
+- New "Recently Used First" sorting moves used items to the front (off by default, can be enabled in Settings).
+- New "Keep pinned items on top" and "Refresh list immediately after use" options under Settings → General → History & Storage.
+
+**📋 Smoother Copying:**
+- Copying from a card now closes the main window and returns focus to your app; pinned windows stay open.
+- New "Close main window after copying" switch under Settings → General → Main Panel & Notifications.
+
+**🧰 Screenshot Toolbar:**
+- Adjusted screenshot toolbar button sizes and spacing for fewer mis-clicks.
+
+---
+
+### v2.0.2
 
 > 2026-12-11 · A fresh screenshot toolbar, easier extended tools, and a cleaner pin menu.
 
